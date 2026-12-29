@@ -104,7 +104,7 @@ const frases = [
 
     "La pelota es redonda. El campo también es rectangular. Fin.",
 
-    "Fausto Raina: el primer capítulo de una historia inexplicable.",
+    "Fausto: el primer capítulo de una historia inexplicable.",
 
     "El departamento táctico recomienda tocar la pelota.",
 
@@ -112,7 +112,9 @@ const frases = [
 
     "El entrenador está revisando los resultados. Desde 1998.",
 
-    "CiroFC: más que un club, un problema administrativo."
+    "CiroFC: más que un club, un problema administrativo.",
+
+    "Por el Capi y trofeos y el debutante nuevo..."
 
 ];
 
@@ -159,7 +161,19 @@ const mensajes = [
 
     "El botón está decepcionado.",
 
-    "Fausto ha sido informado de lo sucedido."
+    "Fausto ha sido informado de lo sucedido.",
+
+    "Es en serio?",
+
+    "Lol.",
+
+    "AutoDestruccion en...",
+
+    "CiroFC sera borrado si lo sigues presionando.",
+
+    "Zorro vendra a por ti.",
+
+    "No."
 
 ];
 
